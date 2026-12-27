@@ -46,6 +46,16 @@ public class LocalizeNew : ModSystem
             .ToList()
             ;
 
+        // 投手联合（ThrowerUnification）会改写部分瑟银文本，这些补丁只在它启用时生效
+        List<TFile> throwerUnificationPatches = ZHHJson
+            .Where(file => file.FilePath.Replace('\\', '/').Contains("/ThrowerUnification/"))
+            .ToList();
+        ZHHJson.RemoveAll(throwerUnificationPatches.Contains);
+        if (LoadModAssembly.LoadModContext.ContainsKey("ThrowerUnification"))
+        {
+            ZHHJson.AddRange(throwerUnificationPatches);
+        }
+
         /*var tfile = allHjson.Where(f => f.FilePath.Contains("zh-Hans_Mods.ThoriumMod")).First();
         if (LoadModAssembly.LoadModContext.ContainsKey("RagnarokMod"))
         {
