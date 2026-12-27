@@ -19,6 +19,7 @@ namespace ThoriumModzhcn.ZHhjson.ZHCODETranslator
 				TranslatorLoad.LocalizeByTypeFullName("RagnarokMod.Items.HealerItems.Armor.IntergelacticRamhelm", "UpdateArmorSet", new ()
 				{
 					{"\n星环击中敌怪有 5% 的概率掉落一颗红心。\n按下“盔甲能力”键消耗星环恢复 50 点生命值并获得 100 点生命护盾。","\nHitting an enemy with an asteroid has an 5% chance to drop a heart\nPressing the 'Armor Ability' key will use up the asteroids to replenish 50 health and grants you a lifeshield of 100"},
+					{"\n星环的力量已耗尽","\nThe power of your asteroids is currently exhausted"},
 				});
 				#endregion RagnarokMod.Items.HealerItems.Armor.IntergelacticRamhelm
 
@@ -30,6 +31,14 @@ namespace ThoriumModzhcn.ZHhjson.ZHCODETranslator
 					{"\n星环的力量已耗尽","\nThe power of your asteroids is currently exhausted"},
 				});
 				#endregion RagnarokMod.Items.BardItems.Armor.IntergelacticRobohelm
+
+				#region RagnarokMod.Utils.RagnarokModPlayer
+				// 拉格纳洛克为多套盗贼护甲追加最大潜伏值时直接拼接了英文后缀
+				TranslatorLoad.LocalizeByTypeFullName("RagnarokMod.Utils.RagnarokModPlayer", "AddStealth", new ()
+				{
+					{" 最大潜伏值"," maximum stealth"},
+				});
+				#endregion RagnarokMod.Utils.RagnarokModPlayer
 
 
 				#region RagnarokMod.Common.ModSystems.OtherModsCompat
