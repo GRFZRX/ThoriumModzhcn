@@ -17,6 +17,7 @@ namespace ThoriumModzhcn
             ZHhjson.ZHCODETranslator.SpookyBardHealerTranslator.LoadTranslator();
             ZHhjson.ZHCODETranslator.ThoriumReworkTranslator.LoadTranslator();
             ZHhjson.ZHCODETranslator.RagnarokModTranslator.LoadTranslator();
+            ZHhjson.ZHCODETranslator.WHummusTranslator.LoadTranslator();
         }
     }
     public class ThoriumModzhcnPlayer : ModPlayer
